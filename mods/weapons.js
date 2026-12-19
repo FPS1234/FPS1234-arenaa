@@ -27,9 +27,9 @@
 // and goes on key 1.
 export const armory = {
   name: "Laser Rifle",
-  damage: 0,
-  rpm: 0,
-  magSize: 0,
+  damage: 25,
+  rpm: 100,
+  magSize: 55,
   reason: "",
 };
 
@@ -38,11 +38,11 @@ export const armory = {
 //  glow = the colour of its lasers, like "#00ffcc"
 //  Same number ranges and the same DPS rule as STEP 1.
 export const myBlaster = {
-  name: "",
+  name: NAIL GUN,
   base: "smg",
-  damage: 0,
-  rpm: 0,
-  magSize: 0,
+  damage: 75,
+  rpm: 3,
+  magSize: 01,
   glow: "#ffffff",
   reason: "",
 };
