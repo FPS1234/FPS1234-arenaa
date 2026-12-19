@@ -30,7 +30,7 @@ export const armory = {
   damage: 25,
   rpm: 100,
   magSize: 55,
-  reason: "",
+  reason: KEY1,
 };
 
 // STEP 2 · Your own blaster, on key 4.
@@ -44,7 +44,8 @@ export const myBlaster = {
   rpm: 3,
   magSize: 01,
   glow: "#ffffff",
-  reason: "",
+  reason: KEY4
+,
 };
 
 // EXTRA (only if you finish early) · a twin on key 3: same DPS,
