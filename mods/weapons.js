@@ -30,7 +30,7 @@ export const armory = {
   damage: 25,
   rpm: 100,
   magSize: 55,
-  reason: TO FIGHT AND DEFEND,
+  reason: "TO FIGHT AND DEFEND", 
 };
 
 // STEP 2 · Your own blaster, on key 4.
@@ -44,7 +44,7 @@ export const myBlaster = {
   rpm: 3,
   magSize: 01,
   glow: "#ffffff",
-  reason: TO FIGHT AND DEFEND,
+  reason: "TO FIGHT AND DEFEND", ,
 };
 
 // EXTRA (only if you finish early) · a twin on key 3: same DPS,
