@@ -44,8 +44,7 @@ export const myBlaster = {
   rpm: 3,
   magSize: 01,
   glow: "#ffffff",
-  reason: KEY4
-,
+  reason: KEY4,
 };
 
 // EXTRA (only if you finish early) · a twin on key 3: same DPS,
