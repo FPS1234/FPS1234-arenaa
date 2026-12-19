@@ -30,7 +30,7 @@ export const armory = {
   damage: 25,
   rpm: 100,
   magSize: 55,
-  reason: KEY1,
+  reason: TO FIGHT,
 };
 
 // STEP 2 · Your own blaster, on key 4.
@@ -38,13 +38,13 @@ export const armory = {
 //  glow = the colour of its lasers, like "#00ffcc"
 //  Same number ranges and the same DPS rule as STEP 1.
 export const myBlaster = {
-  name: NAIL GUN,
+  name:"NAIL GUN",
   base: "smg",
   damage: 75,
   rpm: 3,
   magSize: 01,
   glow: "#ffffff",
-  reason: KEY4,
+  reason: TO FIGHT,
 };
 
 // EXTRA (only if you finish early) · a twin on key 3: same DPS,
